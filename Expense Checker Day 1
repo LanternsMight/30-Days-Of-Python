@@ -1,0 +1,11 @@
+def main():
+    print("=== Expense Calculator ===")
+    income = int(input("Enter your monthly income: "))
+    rent = int(input("Enter your monthly rent: "))
+    food = int(input("Enter your monthly food expenses: "))
+    transport = int(input("Enter your monthly transport expenses: "))
+    entertainment = int(input("Enter your monthly entertainment expenses: "))
+    total_expenses = rent + food + transport + entertainment
+    remaining_income = income - total_expenses
+    print(f"\n === Financial Summary === \n Income: ${income} \n Rent: ${rent} \n Food: ${food} \n Transport: ${transport} \n Entertainment: ${entertainment} \n Total Expenses: ${total_expenses} ")
+main()
