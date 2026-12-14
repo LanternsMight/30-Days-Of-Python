@@ -1,0 +1,20 @@
+from random import randint
+def main():
+    try:
+        count = 0
+        random_number = randint(1, 100)
+        while (guess:= int(input("Guess a number between 1 and 100: "))) != random_number and count < 7:
+            count+=1
+            if guess < random_number:
+                print("That number is too low, try again.")
+            else:
+                print("That number is too high, try again.")
+            if count == 7:
+                print(f"Sorry, you have lost. The number was {random_number}, and you have used all your 7 tries.")
+                break
+        if guess == random_number:
+            count+=1
+            print(f"Congratulations, you guessed the number correctly. It took you {count} tries, and the number was {random_number}.")
+    except (ValueError, TypeError):
+        print("Please enter a valid number.")
+main()
